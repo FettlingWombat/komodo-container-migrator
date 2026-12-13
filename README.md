@@ -11,7 +11,7 @@
 
 It can also look up your servers, containers and stacks in [Komodo](https://komo.do). After the move it can point the Komodo Deployment or Stack at the new server, but only when you ask it to.
 
-![Web UI](docs/web-ui.png)
+![Web UI](web-ui.png)
 
 ---
 
@@ -186,8 +186,5 @@ Always look over the `docker create` command in the plan before confirming.
 ```
 container_mover/
 ├── docker_migrate.py      # the tool (CLI + web UI, single file)
-├── komodo-client.json     # Komodo API (OpenAPI) reference used during development
-├── review/                # code review and change log
-├── backup/                # original version of the script
 └── docs/web-ui.png        # screenshot
 ```

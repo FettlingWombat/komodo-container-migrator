@@ -11,7 +11,7 @@
 
 It can also look up your servers, containers and stacks in [Komodo](https://komo.do). After the move it can point the Komodo Deployment or Stack at the new server, but only when you ask it to.
 
-![Web UI](docs/web-ui.png)
+![Web UI](web-ui.png)
 
 ---
 

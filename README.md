@@ -187,7 +187,5 @@ Always look over the `docker create` command in the plan before confirming.
 container_mover/
 ├── docker_migrate.py      # the tool (CLI + web UI, single file)
 ├── komodo-client.json     # Komodo API (OpenAPI) reference used during development
-├── review/                # code review and change log
-├── backup/                # original version of the script
-└── docs/web-ui.png        # screenshot
+└── web-ui.png        # screenshot
 ```
